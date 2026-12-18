@@ -1,5 +1,7 @@
 # Toaster component for hogosuru
 
+For hogosuru v2, see [v2](v2/README.md): `github.com/realPy/hogosurutoaster/v2`.
+
 Toaster implementation for hogosuru
 
 ## How to use?
